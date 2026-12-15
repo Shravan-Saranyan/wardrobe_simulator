@@ -1,9 +1,9 @@
 // Stores all Clothing objects in double circular linked list
-public class DCLinkedList() {
+public class DCLinkedList {
     private Node head;
     private Node tail;
     private int size;
-    public static class Node() {
+    public static class Node {
         Clothing clothing;
         Node next;
         Node prev;
@@ -48,7 +48,7 @@ public class DCLinkedList() {
         head.prev = tail;
         return removeNode.clothing;
     }
-    public Clothing removeAt() {
+    public Clothing removeAt(int index) {
         Node removeNode = head;
         for (int i=0; i<index; i++) {
             removeNode = removeNode.next;
@@ -57,6 +57,17 @@ public class DCLinkedList() {
         tail.next = head;
         head.prev = tail;
         return removeNode.clothing;
+    }
+
+    // Added Afterward
+    public int getSize() {
+        return size;
+    }
+    public Clothing getHead() {
+        return head.clothing;
+    }
+    public Clothing getTail() {
+        return tail.clothing;
     }
 
 }

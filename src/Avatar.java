@@ -2,8 +2,8 @@ import java.util.Stack;
 
 public class Avatar {
 
-        private Stack<Clothing> worn = new Stack<>();
-        private Stack<Clothing> redoStack = new Stack<>();
+        private final Stack<Clothing> worn = new Stack<>();
+        private final Stack<Clothing> redoStack = new Stack<>();
 
         public void dress(Clothing clothing) {
 

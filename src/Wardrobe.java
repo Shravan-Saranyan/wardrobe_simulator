@@ -1,9 +1,9 @@
+public class Wardrobe {
 /**
  * A wardrobe that stores {@link Clothing} in a circular doubly linked list. The
  * wardrobe keeps a current position that can be scrolled forward and
  * back; scrolling past either end wraps around to the other end.
  */
-public class Wardrobe {
     private final DCLinkedList selection;
 
     /** Index of the item the wardrobe is currently scrolled to. */
